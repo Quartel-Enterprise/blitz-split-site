@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "L’app parle désormais birman : choisis « မြန်မာ » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Tu peux maintenant choisir l'anglais britannique, australien ou canadien comme langue de l'app, chacun avec son orthographe.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais estonien : choisis « Eesti » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais goudjarati : choisis « ગુજરાતી » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais kannada : choisis « ಕನ್ನಡ » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais khmer : choisis « ខ្មែរ » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Les groupes peuvent maintenant partager en kyat birman (MMK) et en riel cambodgien (KHR), et un nouveau groupe créé au Myanmar ou au Cambodge démarre dans la devise du pays.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais letton : choisis « Latviešu » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais lituanien : choisis « Lietuvių » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais malayalam : choisis « മലയാളം » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais mongol, kirghiz, lao, islandais, basque, galicien et romanche : choisis le tien dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais népalais, azerbaïdjanais, amharique, cingalais et kazakh : choisis le tien dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais odia : choisis « ଓଡ଼ିଆ » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais pendjabi : choisis « ਪੰਜਾਬੀ » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais slovène : choisis « Slovenščina » dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app parle désormais zoulou, afrikaans, géorgien, arménien, albanais, macédonien et biélorusse : choisis le tien dans Profil › Langue, ou laisse-la suivre ton appareil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Après avoir publié un commentaire sur une dépense, l'écran défile jusqu'à lui pour que vous le voyiez, et sur téléphone le clavier se ferme.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Les cartes, lignes et boutons s'éclairent désormais sous le pointeur sur Mac et sur iPad avec une souris ou un trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Une photo ajoutée à une dépense s’ouvre désormais en entier : un long reçu n’est plus coupé, et la vignette montre toujours le carré que vous avez cadré.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dans « Soldes avec les personnes » sur l’accueil, les personnes qui ne tiennent pas s’affichent en visages et « +N », qui ouvre Soldes.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Dans Toutes les dépenses, « Qui a payé » liste maintenant les personnes de vos groupes : choisissez-en une ou plusieurs pour voir les dépenses que chacune a payées.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Un long reçu, comme la capture d’un paiement, tient désormais en entier dans la photo de la dépense : dézoome jusqu’à tout voir.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "« Soldes avec les personnes » sur l’accueil ne s’étire plus dans une fenêtre large : les personnes s’affichent en cartes de largeur fixe.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Correction d'un problème qui pouvait bloquer le chargement de l'app si le navigateur ne parvenait pas à ouvrir le stockage local ; elle réessaie désormais et propose un bouton pour réessayer.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikacioni tani flet birmanisht: zgjidhni \"မြန်မာ\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Tani mund të zgjidhni anglishten britanike, australiane ose kanadeze si gjuhë të aplikacionit, secila me drejtshkrimin e vet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet estonisht: zgjidhni \"Eesti\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet guxharatisht: zgjidhni \"ગુજરાતી\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet kanadisht: zgjidhni \"ಕನ್ನಡ\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet khmerisht: zgjidhni \"ខ្មែរ\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupet tani mund të ndajnë në kiatin e Mianmarit (MMK) dhe në rielin kamboxhian (KHR), dhe një grup i ri në Mianmar ose Kamboxhia nis me monedhën e vet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet letonisht: zgjidhni \"Latviešu\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet lituanisht: zgjidhni \"Lietuvių\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet malajalamisht: zgjidhni \"മലയാളം\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet mongolisht, kirgizisht, laosisht, islandisht, baskisht, galicisht dhe retoromanisht: zgjidhni gjuhën tuaj te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet nepalisht, azerbajxhanisht, amarisht, sinhalisht dhe kazakisht: zgjidhni gjuhën tuaj te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet odisht: zgjidhni \"ଓଡ଼ିଆ\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet panxhabisht: zgjidhni \"ਪੰਜਾਬੀ\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet sllovenisht: zgjidhni \"Slovenščina\" te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacioni tani flet zulu, afrikanisht, gjeorgjisht, armenisht, shqip, maqedonisht dhe bjellorusisht: zgjidhni gjuhën tuaj te Profili › Gjuha, ose lëreni të ndjekë pajisjen tuaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pasi publikoni një koment te një shpenzim, faqja lëviz te komenti juaj që ta shihni, dhe në telefon tastiera mbyllet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kartat, rreshtat dhe butonat tani ndriçohen nën treguesin në Mac dhe në iPad me mi ose trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Një foto e shtuar te një shpenzim tani hapet e plotë, kështu që një kupon i gjatë nuk pritet; pllaka e saj tregon ende katrorin që keni zgjedhur.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Te “Bilancet me njerëzit” në Kreu, njerëzit që nuk nxënë shfaqen me fytyrat e tyre dhe “+N”, që hap Bilancet.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Te Të gjitha shpenzimet, \"Kush pagoi\" tani rendit njerëzit e grupeve tuaja: zgjidhni një ose më shumë për të parë shpenzimet që ka paguar secili prej tyre.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Një kupon i gjatë, si një pamje ekrani e një pagese, tani hyn i tëri në foton e një shpenzimi: zvogëloni derisa të duket i gjithi.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Bilancet me njerëzit” te Kreu nuk shtrihet më në të gjithë një dritare të gjerë: njerëzit shfaqen si karta me gjerësi fikse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "U rregullua një problem ku aplikacioni mund të bllokohej duke u ngarkuar nëse shfletuesi nuk hapte dot ruajtjen lokale; tani provon përsëri dhe shfaq një buton për ta provuar sërish.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

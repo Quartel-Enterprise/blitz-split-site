@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Die App spricht jetzt Birmanisch: Wähle „မြန်မာ“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Du kannst jetzt britisches, australisches oder kanadisches Englisch als Sprache der App wählen, jeweils mit eigener Schreibweise.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Estnisch: Wähle „Eesti“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Gujarati: Wähle „ગુજરાતી“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Kannada: Wähle „ಕನ್ನಡ“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Khmer: Wähle „ខ្មែរ“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Gruppen können jetzt in Myanmar-Kyat (MMK) und Kambodschanischen Riel (KHR) teilen, und eine neue Gruppe in Myanmar oder Kambodscha startet in der Landeswährung.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Lettisch: Wähle „Latviešu“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Litauisch: Wähle „Lietuvių“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Malayalam: Wähle „മലയാളം“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Mongolisch, Kirgisisch, Laotisch, Isländisch, Baskisch, Galicisch und Rätoromanisch: Wähle deine Sprache unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Nepali, Aserbaidschanisch, Amharisch, Singhalesisch und Kasachisch: Wähle deine Sprache unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Odia: Wähle „ଓଡ଼ିଆ“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Punjabi: Wähle „ਪੰਜਾਬੀ“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Slowenisch: Wähle „Slovenščina“ unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die App spricht jetzt Zulu, Afrikaans, Georgisch, Armenisch, Albanisch, Mazedonisch und Belarussisch: Wähle deine Sprache unter Profil › Sprache oder lass sie deinem Gerät folgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nachdem du einen Kommentar zu einer Ausgabe gepostet hast, scrollt die Ansicht zu ihm, und auf dem Handy schließt sich die Tastatur.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Karten, Zeilen und Tasten werden jetzt unter dem Zeiger hervorgehoben, auf dem Mac und auf dem iPad mit Maus oder Trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Ein Foto zu einer Ausgabe öffnet sich jetzt vollständig, ein langer Beleg wird also nicht mehr abgeschnitten; die Vorschau zeigt weiter das gewählte Quadrat.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In „Salden mit Personen“ auf der Startseite erscheinen die Personen, die keinen Platz haben, als Gesichter und „+N“, das Salden öffnet.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "In „Alle Ausgaben“ listet „Wer hat bezahlt“ jetzt die Personen deiner Gruppen: Wähle eine oder mehrere, um die Ausgaben zu sehen, die sie bezahlt haben.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ein langer Beleg, etwa ein Screenshot einer Zahlung, passt jetzt ganz ins Foto der Ausgabe: Zoome heraus, bis er vollständig zu sehen ist.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Salden mit Personen“ auf der Startseite zieht sich in einem breiten Fenster nicht mehr in die Länge: Personen erscheinen als Karten mit fester Breite.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ein Problem wurde behoben, bei dem die App beim Laden hängen bleiben konnte, wenn der Browser den lokalen Speicher nicht öffnen konnte; sie versucht es nun erneut und bietet eine Schaltfläche zum Wiederholen.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

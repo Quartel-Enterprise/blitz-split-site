@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Uygulama artık Birmanca konuşuyor: Profil › Dil'de \"မြန်မာ\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Artık uygulamanın dili olarak İngiliz, Avustralya veya Kanada İngilizcesini seçebilirsin; her biri kendi yazımıyla.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Estonca konuşuyor: Profil › Dil'de \"Eesti\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Güceratça konuşuyor: Profil › Dil'de \"ગુજરાતી\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Kannada dilinde konuşuyor: Profil › Dil'de \"ಕನ್ನಡ\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Kmerce konuşuyor: Profil › Dil'de \"ខ្មែរ\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Gruplar artık Myanmar kyatı (MMK) ve Kamboçya rieli (KHR) ile bölebiliyor; Myanmar veya Kamboçya'da açılan yeni bir grup o ülkenin para birimiyle başlıyor.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Letonca konuşuyor: Profil › Dil'de \"Latviešu\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Litvanca konuşuyor: Profil › Dil'de \"Lietuvių\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Malayalamca konuşuyor: Profil › Dil'de \"മലയാളം\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Moğolca, Kırgızca, Laoca, İzlandaca, Baskça, Galiçyaca ve Romanşça konuşuyor: Profil › Dil'de kendi dilini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Nepalce, Azerbaycan Türkçesi, Amharca, Seylanca ve Kazakça konuşuyor: Profil › Dil'de kendi dilini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Oriya dili konuşuyor: Profil › Dil'de \"ଓଡ଼ିଆ\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Pencapça konuşuyor: Profil › Dil'de \"ਪੰਜਾਬੀ\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Slovence konuşuyor: Profil › Dil'de \"Slovenščina\" seçeneğini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uygulama artık Zuluca, Afrikaanca, Gürcüce, Ermenice, Arnavutça, Makedonca ve Belarusça konuşuyor: Profil › Dil'de kendi dilini seç veya cihazının dilini izlesin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Bir harcamaya yorum gönderdikten sonra ekran yorumuna kayar, böylece onu görürsün; telefonda klavye de kapanır.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kartlar, satırlar ve düğmeler artık Mac'te ve fare ya da izleme dörtgeni bağlı iPad'de işaretçinin altında vurgulanıyor.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Harcamaya eklenen fotoğraf artık tamamıyla açılıyor, böylece uzun bir fiş kesilmiyor; küçük resim seçtiğiniz kareyi göstermeye devam ediyor.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ana sayfadaki “Kişilerle bakiyeler”de sığmayan kişiler yüzleri ve “+N” olarak görünür; bu da Bakiyeler'i açar.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Tüm harcamalar'da \"Kim ödedi\" artık gruplarındaki kişileri listeliyor: her birinin ödediği harcamaları görmek için bir veya daha fazla kişi seç.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ödeme ekran görüntüsü gibi uzun bir makbuz artık harcamanın fotoğrafına tamamen sığıyor: tamamı görünene kadar uzaklaştır.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ana sayfadaki “Kişilerle bakiyeler” geniş bir pencerede artık uzamıyor: kişiler sabit genişlikte kartlar olarak görünüyor.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Tarayıcı yerel depolamayı açamadığında uygulamanın yükleme ekranında takılmasına yol açan sorun düzeltildi; artık yeniden deniyor ve tekrar deneme düğmesi gösteriyor.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

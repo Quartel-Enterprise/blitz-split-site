@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "A aplicación agora fala birmano: escolla \"မြန်မာ\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora pode escoller inglés británico, australiano ou canadense como idioma da aplicación, cada un coa súa propia ortografía.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala estoniano: escolla \"Eesti\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala guxarati: escolla \"ગુજરાતી\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala canarés: escolla \"ಕನ್ನಡ\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala khmer: escolla \"ខ្មែរ\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Os grupos agora poden dividir en kyat birmano (MMK) e riel camboxano (KHR), e un grupo novo en Birmania ou Camboxa comeza na súa propia moeda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala letón: escolla \"Latviešu\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala lituano: escolla \"Lietuvių\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala malabar: escolla \"മലയാളം\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala mongol, quirguiz, laosiano, islandés, éuscaro, galego e romanche: escolla o seu en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala nepalí, azerbaixano, amhárico, cingalés e kazako: escolla o seu en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala oriá: escolla \"ଓଡ଼ିଆ\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala panxabí: escolla \"ਪੰਜਾਬੀ\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala esloveno: escolla \"Slovenščina\" en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A aplicación agora fala zulú, afrikaans, xeorxiano, armenio, albanés, macedonio e bielorruso: escolla o seu en Perfil › Idioma, ou deixe que siga o seu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Despois de publicar un comentario nun gasto, desprázase ata o seu comentario para que o vexa, e no teléfono péchase o teclado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "As tarxetas, filas e botóns agora ilumínanse baixo o punteiro no Mac e nun iPad con rato ou trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Unha foto engadida a un gasto agora ábrese enteira, así que un recibo longo non se corta; a súa miniatura segue a mostrar o cadrado que vostede encadrou.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En “Saldos con persoas” en Inicio, as persoas que non caben móstranse coas súas caras e “+N”, que abre Saldos.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "En Todos os gastos, \"Quen pagou\" agora lista as persoas dos seus grupos: escolla unha ou máis para ver os gastos que pagou cada unha.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Un recibo longo, como unha captura de pantalla dun pagamento, agora cabe enteiro na foto dun gasto: afaste o zoom ata que se vexa todo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldos con persoas” en Inicio xa non se estira ao longo dunha xanela ancha: as persoas móstranse como tarxetas de largura fixa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corriximos un problema polo que a app podía quedar cargando se o navegador non daba aberto o almacenamento local; agora reintenta e ofrece un botón para tentalo de novo.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

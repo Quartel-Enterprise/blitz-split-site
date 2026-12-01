@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Burma: pilih \"မြန်မာ\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kini anda boleh memilih bahasa Inggeris British, Australia atau Kanada sebagai bahasa aplikasi, masing-masing dengan ejaannya sendiri.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Estonia: pilih \"Eesti\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Gujarati: pilih \"ગુજરાતી\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Kannada: pilih \"ಕನ್ನಡ\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Khmer: pilih \"ខ្មែរ\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kumpulan kini boleh membahagi dalam kyat Myanmar (MMK) dan riel Kemboja (KHR), dan kumpulan baharu yang dibuat di Myanmar atau Kemboja bermula dengan mata wang negara itu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Latvia: pilih \"Latviešu\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Lithuania: pilih \"Lietuvių\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Malayalam: pilih \"മലയാളം\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Mongolia, Kirghiz, Lao, Iceland, Basque, Galicia dan Romansh: pilih bahasa anda di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Nepal, Azerbaijan, Amhara, Sinhala dan Kazakh: pilih bahasa anda di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Odia: pilih \"ଓଡ଼ିଆ\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Punjabi: pilih \"ਪੰਜਾਬੀ\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Slovenia: pilih \"Slovenščina\" di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi ini kini tersedia dalam bahasa Zulu, Afrikaans, Georgia, Armenia, Albania, Macedonia dan Belarus: pilih bahasa anda di Profil › Bahasa, atau biarkan ia mengikut peranti anda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Selepas anda menghantar komen pada bil, skrin menatal ke komen anda supaya anda dapat melihatnya, dan pada telefon papan kekunci ditutup.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kad, baris dan butang kini menyala di bawah penuding pada Mac dan pada iPad dengan tetikus atau pad jejak.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Foto yang ditambah pada bil kini dibuka sepenuhnya, jadi resit panjang tidak terpotong; imej kecilnya masih menunjukkan segi empat yang anda pilih.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dalam “Baki dengan orang lain” di Laman Utama, orang yang tidak muat dipaparkan sebagai wajah mereka dan “+N”, yang membuka Baki.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Dalam Semua perbelanjaan, \"Siapa yang membayar\" kini menyenaraikan orang dalam kumpulan anda: pilih seorang atau lebih untuk melihat bil yang dibayar oleh setiap orang.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Resit yang panjang, seperti tangkapan skrin pembayaran, kini muat sepenuhnya dalam foto bil: zum keluar sehingga semuanya kelihatan.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Baki dengan orang lain” di Laman Utama tidak lagi meregang dalam tetingkap yang lebar: orang dipaparkan sebagai kad berlebar tetap.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Membaiki masalah yang menyebabkan aplikasi mungkin tersekat semasa memuatkan jika pelayar gagal membuka storan setempat; kini ia mencuba semula dan memaparkan butang cuba lagi.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

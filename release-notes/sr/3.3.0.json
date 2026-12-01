@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikacija sada govori burmanski: izaberi „မြန်မာ“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sada kao jezik aplikacije možeš da izabereš britanski, australijski ili kanadski engleski, svaki sa sopstvenim pravopisom.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori estonski: izaberi „Eesti“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori gudžarati: izaberi „ગુજરાતી“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori kanada: izaberi „ಕನ್ನಡ“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori kmerski: izaberi „ខ្មែរ“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupe sada mogu da dele u mjanmarskim kjatima (MMK) i kambodžanskim rijelima (KHR), a nova grupa napravljena u Mjanmaru ili Kambodži počinje u valuti te zemlje.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori letonski: izaberi „Latviešu“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori litvanski: izaberi „Lietuvių“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori malajalam: izaberi „മലയാളം“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori mongolski, kirgiski, laoski, islandski, baskijski, galicijski i retoromanski: izaberi svoj u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori nepalski, azerbejdžanski, amharski, sinhaleški i kazaški: izaberi svoj u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori orijski: izaberi „ଓଡ଼ିଆ“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori pandžapski: izaberi „ਪੰਜਾਬੀ“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori slovenački: izaberi „Slovenščina“ u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori zulu, afrikans, gruzijski, jermenski, albanski, makedonski i beloruski: izaberi svoj u Profil › Jezik ili je pusti da prati tvoj uređaj.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kada objavite komentar na trošak, ekran se pomera do njega da biste ga videli, a na telefonu se tastatura zatvara.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kartice, redovi i dugmad se sada ističu ispod pokazivača na Mac-u i na iPad-u sa mišem ili tačpedom.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Fotografija dodata računu sada se otvara cela, pa dug račun više nije odsečen; sličica i dalje prikazuje kvadrat koji si izabrao.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "U „Stanjima sa ljudima” na početnom ekranu ljudi koji ne stanu prikazuju se kao njihova lica i „+N”, koji otvara Stanja.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "U Svim troškovima „Ko je platio” sada prikazuje osobe iz vaših grupa: izaberite jednu ili više da vidite troškove koje je svaka platila.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dugačak račun, poput snimka ekrana plaćanja, sada staje ceo u fotografiju troška: umanji zum dok se ne vidi ceo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Stanja sa ljudima” na početnom ekranu više se ne razvlače u širokom prozoru: ljudi se prikazuju kao kartice stalne širine.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ispravljen je problem zbog kog je aplikacija mogla da se zaglavi pri učitavanju ako pregledač nije mogao da otvori lokalno skladište; sada pokušava ponovo i prikazuje dugme za ponovni pokušaj.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

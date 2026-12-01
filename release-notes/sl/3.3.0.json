@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikacija je zdaj na voljo v burmanščini: v Profil › Jezik izberi „မြန်မာ“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Zdaj lahko za jezik aplikacije izbereš britansko, avstralsko ali kanadsko angleščino, vsako s svojim črkovanjem.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija zdaj govori estonsko: v Profil › Jezik izberi „Eesti“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v gudžaratščini: v Profil › Jezik izberi „ગુજરાતી“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v kanareščini: v Profil › Jezik izberi „ಕನ್ನಡ“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v kmerščini: v Profil › Jezik izberi „ខ្មែរ“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Skupine lahko zdaj delijo v mjanmarskih kjatih (MMK) in kamboških rielih (KHR), nova skupina, ustvarjena v Mjanmaru ali Kambodži, pa začne v valuti te države.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija zdaj govori latvijsko: v Profil › Jezik izberi „Latviešu“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija zdaj govori litovsko: v Profil › Jezik izberi „Lietuvių“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v malajalamščini: v Profil › Jezik izberi „മലയാളം“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v mongolščini, kirgiščini, laoščini, islandščini, baskovščini, galicijščini in retoromanščini: v Profil › Jezik izberi svojega ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v nepalščini, azerbajdžanščini, amharščini, sinhalščini in kazaščini: v Profil › Jezik izberi svojega ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v odijščini: v Profil › Jezik izberi „ଓଡ଼ିଆ“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v pandžabščini: v Profil › Jezik izberi „ਪੰਜਾਬੀ“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija zdaj govori slovensko: v Profil › Jezik izberi „Slovenščina“ ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija je zdaj na voljo v zulujščini, afrikanščini, gruzinščini, armenščini, albanščini, makedonščini in beloruščini: v Profil › Jezik izberi svojega ali pa naj sledi jeziku tvoje naprave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ko objaviš komentar pri strošku, se prikaz pomakne do tvojega komentarja, da ga vidiš, na telefonu pa se tipkovnica zapre.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kartice, vrstice in gumbi se zdaj osvetlijo pod kazalcem na Macu in na iPadu z miško ali sledilno ploščico.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Fotografija, dodana računu, se zdaj odpre v celoti, zato dolg račun ni več odrezan; sličica še vedno kaže kvadrat, ki si ga izbral.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "V »Stanjih z ljudmi« na začetnem zaslonu so ljudje, ki ne gredo zraven, prikazani kot njihovi obrazi in »+N«, ki odpre Stanja.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "V Vseh stroških zdaj „Kdo je plačal” prikaže ljudi iz tvojih skupin: izberi enega ali več, da vidiš stroške, ki jih je plačal vsak.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dolg račun, na primer posnetek zaslona plačila, se zdaj v celoti prilega fotografiji stroška: oddalji, dokler ni viden ves.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "»Stanja z ljudmi« na začetnem zaslonu se v širokem oknu ne raztegnejo več: ljudje so prikazani kot kartice stalne širine.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Odpravili smo težavo, zaradi katere se je aplikacija lahko zataknila pri nalaganju, če brskalnik ni mogel odpreti lokalne shrambe; zdaj poskusi znova in ponudi gumb za nov poskus.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

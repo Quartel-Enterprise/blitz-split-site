@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Appen snakker nå burmesisk: velg «မြန်မာ» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nå kan du velge britisk, australsk eller kanadisk engelsk som appens språk, hver med sin egen stavemåte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå estisk: velg «Eesti» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå gujarati: velg «ગુજરાતી» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå kannada: velg «ಕನ್ನಡ» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå khmer: velg «ខ្មែរ» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupper kan nå dele i myanmarske kyat (MMK) og kambodsjanske riel (KHR), og en ny gruppe som opprettes i Myanmar eller Kambodsja, starter i landets egen valuta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå latvisk: velg «Latviešu» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå litauisk: velg «Lietuvių» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå malayalam: velg «മലയാളം» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå mongolsk, kirgisisk, laotisk, islandsk, baskisk, galisisk og retoromansk: velg ditt i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå nepali, aserbajdsjansk, amharisk, singalesisk og kasakhisk: velg ditt i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå odia: velg «ଓଡ଼ିଆ» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå panjabi: velg «ਪੰਜਾਬੀ» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå slovensk: velg «Slovenščina» i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen snakker nå zulu, afrikaans, georgisk, armensk, albansk, makedonsk og belarusisk: velg ditt i Profil › Språk, eller la den følge enheten din.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Når du har postet en kommentar på en utgift, ruller skjermen til den så du ser den, og på mobilen lukkes tastaturet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kort, rader og knapper lyser nå opp under pekeren på Mac og på iPad med mus eller styreflate.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Et bilde lagt til en utgift åpnes nå i sin helhet, så en lang kvittering blir ikke kuttet; miniatyrbildet viser fortsatt kvadratet du valgte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I «Saldoer med personer» på Hjem vises de som ikke får plass som ansiktene sine og «+N», som åpner Saldoer.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "I Alle utgifter viser \"Hvem som betalte\" nå personene i gruppene dine: velg én eller flere for å se utgiftene hver av dem betalte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En lang kvittering, som en skjermdump av en betaling, får nå plass i sin helhet i utgiftens bilde: zoom ut til hele vises.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "«Saldoer med personer» på Hjem strekkes ikke lenger ut i et bredt vindu: personer vises som kort med fast bredde.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fikset et problem der appen kunne bli stående og laste hvis nettleseren ikke klarte å åpne lokal lagring; nå prøver den på nytt og viser en knapp for å prøve igjen.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

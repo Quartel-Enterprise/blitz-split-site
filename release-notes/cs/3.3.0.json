@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikace teď mluví barmsky: vyber „မြန်မာ“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nyní si můžeš jako jazyk aplikace vybrat britskou, australskou nebo kanadskou angličtinu, každou s vlastním pravopisem.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví estonsky: vyber „Eesti“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví gudžarátsky: vyber „ગુજરાતી“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví kannadsky: vyber „ಕನ್ನಡ“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví khmersky: vyber „ខ្មែរ“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Skupiny teď můžou dělit v myanmarských kjatech (MMK) a kambodžských rielech (KHR) a nová skupina založená v Myanmaru nebo Kambodži začne v místní měně.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví lotyšsky: vyber „Latviešu“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví litevsky: vyber „Lietuvių“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví malajálamsky: vyber „മലയാളം“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví mongolsky, kyrgyzsky, laosky, islandsky, baskicky, galicijsky a rétorománsky: vyber si svůj jazyk v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví nepálsky, ázerbájdžánsky, amharsky, sinhálsky a kazašsky: vyber si svůj jazyk v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví urijsky: vyber „ଓଡ଼ିଆ“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví paňdžábsky: vyber „ਪੰਜਾਬੀ“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví slovinsky: vyber „Slovenščina“ v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikace teď mluví zulsky, afrikánsky, gruzínsky, arménsky, albánsky, makedonsky a bělorusky: vyber si svůj jazyk v Profil › Jazyk, nebo nech jazyk zařízení.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Po odeslání komentáře k výdaji se obrazovka posune k němu, abyste ho viděli, a na telefonu se klávesnice zavře.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Karty, řádky a tlačítka se teď zvýrazní pod ukazatelem na Macu a na iPadu s myší nebo trackpadem.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Fotka přidaná k útratě se teď otevře celá, takže dlouhá účtenka už není oříznutá; náhled dál ukazuje vybraný čtverec.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "V „Zůstatcích s lidmi“ na domovské obrazovce se lidé, kteří se nevejdou, zobrazí jako jejich tváře a „+N“, které otevře Zůstatky.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Ve Všech výdajích nyní filtr „Kdo platil“ ukazuje lidi z vašich skupin: vyberte jednoho či více a uvidíte výdaje, které každý zaplatil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dlouhá účtenka, třeba snímek obrazovky platby, se teď vejde celá do fotky výdaje: oddal, dokud není vidět celá.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Zůstatky s lidmi“ na domovské obrazovce se v širokém okně už neroztahují: lidé se zobrazují jako karty pevné šířky.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Opravili jsme problém, kdy aplikace mohla zůstat zaseknutá při načítání, pokud prohlížeč nedokázal otevřít místní úložiště; nyní akci zopakuje a nabídne tlačítko pro další pokus.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

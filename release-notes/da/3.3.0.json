@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Appen taler nu burmesisk: vælg »မြန်မာ« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nu kan du vælge britisk, australsk eller canadisk engelsk som appens sprog, hver med sin egen stavemåde.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu estisk: vælg »Eesti« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu gujarati: vælg »ગુજરાતી« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu kannada: vælg »ಕನ್ನಡ« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu khmer: vælg »ខ្មែរ« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupper kan nu dele i myanmarske kyat (MMK) og cambodjanske riel (KHR), og en ny gruppe, der oprettes i Myanmar eller Cambodja, starter i landets egen valuta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu lettisk: vælg »Latviešu« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu litauisk: vælg »Lietuvių« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu malayalam: vælg »മലയാളം« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu mongolsk, kirgisisk, laotisk, islandsk, baskisk, galicisk og rætoromansk: vælg dit i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu nepali, aserbajdsjansk, amharisk, singalesisk og kasakhisk: vælg dit i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu odia: vælg »ଓଡ଼ିଆ« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu punjabi: vælg »ਪੰਜਾਬੀ« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu slovensk: vælg »Slovenščina« i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Appen taler nu zulu, afrikaans, georgisk, armensk, albansk, makedonsk og belarusisk: vælg dit i Profil › Sprog, eller lad den følge din enhed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Når du har skrevet en kommentar til en udgift, ruller skærmen hen til den, så du kan se den, og på mobilen lukkes tastaturet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kort, rækker og knapper lyser nu op under markøren på Mac og på iPad med mus eller pegefelt.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Et foto tilføjet til en udgift åbnes nu helt, så en lang kvittering ikke bliver skåret af; miniaturen viser stadig det kvadrat, du valgte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I “Saldi med personer” på Hjem vises dem, der ikke er plads til, som deres ansigter og “+N”, som åbner Saldi.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "I Alle udgifter viser \"Hvem der betalte\" nu personerne i dine grupper: vælg én eller flere for at se de udgifter, hver af dem betalte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En lang kvittering, som et skærmbillede af en betaling, kan nu være der i sin helhed i udgiftens foto: zoom ud, til det hele kan ses.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldi med personer” på Hjem strækkes ikke længere ud i et bredt vindue: personer vises som kort med fast bredde.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rettede et problem, hvor appen kunne sidde fast på indlæsning, hvis browseren ikke kunne åbne lokal lagring; nu prøver den igen og viser en knap til at prøve igen.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

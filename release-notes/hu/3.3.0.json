@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Az app mostantól burmai nyelven is beszél: válaszd a „မြန်မာ” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mostantól az alkalmazás nyelvének választhatsz brit, ausztrál vagy kanadai angolt, mindegyiket a saját helyesírásával.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól észtül is beszél: válaszd az „Eesti” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól gudzsaratiul is beszél: válaszd a „ગુજરાતી” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól kannada nyelven is beszél: válaszd a „ಕನ್ನಡ” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól khmer nyelven is beszél: válaszd a „ខ្មែរ” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A csoportok mostantól mianmari kjatot (MMK) és kambodzsai rielt (KHR) is használhatnak, és a Mianmarban vagy Kambodzsában létrehozott új csoport az ország saját pénznemében indul.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól lettül is beszél: válaszd a „Latviešu” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól litvánul is beszél: válaszd a „Lietuvių” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól malajálamul is beszél: válaszd a „മലയാളം” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól mongol, kirgiz, lao, izlandi, baszk, galiciai és rétoromán nyelven is beszél: válaszd ki a sajátodat a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól nepáli, azerbajdzsáni, amhara, szingaléz és kazah nyelven is beszél: válaszd ki a sajátodat a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól orija nyelven is beszél: válaszd a „ଓଡ଼ିଆ” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól pandzsábiul is beszél: válaszd a „ਪੰਜਾਬੀ” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól szlovénul is beszél: válaszd a „Slovenščina” lehetőséget a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Az app mostantól zulu, afrikaans, grúz, örmény, albán, macedón és belarusz nyelven is beszél: válaszd ki a sajátodat a Profil › Nyelv menüben, vagy hagyd, hogy az eszközöd nyelvét kövesse.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Miután hozzászólást írsz egy kiadáshoz, a képernyő odagörget hozzá, hogy lásd, telefonon pedig bezárul a billentyűzet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A kártyák, sorok és gombok most kiemelődnek a mutató alatt Macen és egérrel vagy trackpaddel használt iPaden.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "A kiadáshoz adott fotó most egészben nyílik meg, így a hosszú blokk nem vágódik le; a bélyegkép továbbra is a kijelölt négyzetet mutatja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A Kezdőlap „Egyenlegek emberekkel” részében akik nem férnek el, az arcukkal és „+N”-nel jelennek meg, ami megnyitja az Egyenlegeket.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Az Összes kiadásban a „Ki fizetett” mostantól a csoportjaid tagjait mutatja: válassz ki egyet vagy többet, és lásd, ki melyik kiadást fizette.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Egy hosszú nyugta, például egy fizetésről készült képernyőkép, most már egészben belefér a kiadás fotójába: kicsinyíts, amíg az egész látszik.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A Kezdőlap „Egyenlegek emberekkel” része széles ablakban már nem nyúlik szét: az emberek rögzített szélességű kártyákként jelennek meg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Javítottunk egy hibát, amely miatt az alkalmazás beragadhatott a betöltésnél, ha a böngésző nem tudta megnyitni a helyi tárhelyet; most újrapróbálkozik, és megjelenít egy gombot az újrakezdéshez.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

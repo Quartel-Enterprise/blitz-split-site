@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "L’app ora parla birmano: scegli \"မြန်မာ\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ora puoi scegliere l'inglese britannico, australiano o canadese come lingua dell'app, ognuno con la sua ortografia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla estone: scegli \"Eesti\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla gujarati: scegli \"ગુજરાતી\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla kannada: scegli \"ಕನ್ನಡ\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla khmer: scegli \"ខ្មែរ\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I gruppi ora possono dividere in kyat birmani (MMK) e in riel cambogiani (KHR), e un nuovo gruppo creato in Myanmar o in Cambogia parte nella valuta locale.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla lettone: scegli \"Latviešu\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla lituano: scegli \"Lietuvių\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla malayalam: scegli \"മലയാളം\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla mongolo, kirghiso, lao, islandese, basco, galiziano e romancio: scegli la tua in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla nepalese, azero, amarico, singalese e kazako: scegli la tua in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla odia: scegli \"ଓଡ଼ିଆ\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla punjabi: scegli \"ਪੰਜਾਬੀ\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla sloveno: scegli \"Slovenščina\" in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ora parla zulu, afrikaans, georgiano, armeno, albanese, macedone e bielorusso: scegli la tua in Profilo › Lingua, oppure lascia che segua il dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dopo aver pubblicato un commento su una spesa, la schermata scorre fino al commento per mostrartelo e sul telefono la tastiera si chiude.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Schede, righe e pulsanti ora si evidenziano sotto il puntatore sul Mac e sull'iPad con mouse o trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Una foto aggiunta a una spesa ora si apre intera, così una ricevuta lunga non viene tagliata; la miniatura mostra sempre il quadrato inquadrato.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In “Saldi con le persone” nella Home, le persone che non ci stanno appaiono come i loro volti e “+N”, che apre Saldi.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "In Tutte le spese, \"Chi ha pagato\" ora elenca le persone dei tuoi gruppi: scegline una o più per vedere le spese pagate da ciascuna.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Una ricevuta lunga, come lo screenshot di un pagamento, ora entra intera nella foto della spesa: riduci lo zoom finché si vede tutta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldi con le persone” nella Home non si allarga più in una finestra ampia: le persone appaiono come schede di larghezza fissa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Risolto un problema per cui l'app poteva restare bloccata nel caricamento se il browser non riusciva ad aprire l'archivio locale; ora riprova e mostra un pulsante per riprovare.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

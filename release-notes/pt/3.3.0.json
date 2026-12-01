@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "O app agora fala birmanês: escolha \"မြန်မာ\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora dá para escolher o inglês britânico, australiano ou canadense como idioma do app, cada um com a sua grafia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala estoniano: escolha \"Eesti\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala guzerate: escolha \"ગુજરાતી\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala canarim: escolha \"ಕನ್ನಡ\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala khmer: escolha \"ខ្មែរ\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Os grupos agora podem dividir em quiate de Mianmar (MMK) e em riel cambojano (KHR), e um grupo novo criado em Mianmar ou no Camboja já começa na moeda local.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala letão: escolha \"Latviešu\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala lituano: escolha \"Lietuvių\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala malaiala: escolha \"മലയാളം\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala mongol, quirguiz, laosiano, islandês, basco, galego e romanche: escolha o seu em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala nepalês, azerbaijano, amárico, cingalês e cazaque: escolha o seu em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala oriá: escolha \"ଓଡ଼ିଆ\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala panjabi: escolha \"ਪੰਜਾਬੀ\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala esloveno: escolha \"Slovenščina\" em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app agora fala zulu, africâner, georgiano, armênio, albanês, macedônio e bielorrusso: escolha o seu em Perfil › Idioma, ou deixe seguir o aparelho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Depois de enviar um comentário numa conta, a tela rola até ele para você ver, e no celular o teclado fecha.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Cards, linhas e botões agora se destacam sob o cursor no Mac e no iPad com mouse ou trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "A foto adicionada a uma conta agora abre inteira, então um comprovante comprido não fica cortado; a miniatura continua mostrando o quadrado que você enquadrou.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Em “Saldos com pessoas” no Início, as pessoas que não cabem aparecem como os rostos delas e “+N”, que abre Saldos.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Em Todas as despesas, \"Quem pagou\" agora lista as pessoas dos seus grupos: escolha uma ou mais para ver as contas que cada uma pagou.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Um comprovante comprido, como o print de um pagamento, agora cabe inteiro na foto da conta: diminua o zoom até ele aparecer todo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldos com pessoas” no Início não se estica mais numa janela larga: as pessoas aparecem como cartões de largura fixa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema em que o app podia ficar preso carregando se o navegador não conseguisse abrir o armazenamento local, agora tentando novamente e oferecendo um botão para tentar de novo.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

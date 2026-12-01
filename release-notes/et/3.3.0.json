@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Rakendus räägib nüüd birma keelt: vali „မြန်မာ“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nüüd saad valida rakenduse keeleks Briti, Austraalia või Kanada inglise keele, igaühe oma õigekirjaga.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd eesti keelt: vali „Eesti“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd gudžarati keelt: vali „ગુજરાતી“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd kannada keelt: vali „ಕನ್ನಡ“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd khmeeri keelt: vali „ខ្មែរ“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupid saavad nüüd jagada Myanmari kjattides (MMK) ja Kambodža rielides (KHR) ning Myanmaris või Kambodžas loodud uus grupp alustab selle riigi valuutas.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd läti keelt: vali „Latviešu“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd leedu keelt: vali „Lietuvių“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd malajalami keelt: vali „മലയാളം“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd mongoli, kirgiisi, lao, islandi, baski, galeegi ja romanši keelt: vali enda oma jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd nepali, aserbaidžaani, amhari, singali ja kasahhi keelt: vali enda oma jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd oria keelt: vali „ଓଡ଼ିଆ“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd pandžabi keelt: vali „ਪੰਜਾਬੀ“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd sloveeni keelt: vali „Slovenščina“ jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rakendus räägib nüüd suulu, afrikaani, gruusia, armeenia, albaania, makedoonia ja valgevene keelt: vali enda oma jaotises Profiil › Keel või lase sel järgida su seadet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kui postitad kulule kommentaari, kerib vaade sinu kommentaarini, et sa seda näeksid, ja telefonis sulgub klaviatuur.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kaardid, read ja nupud tõstetakse nüüd kursori all esile Macis ning hiire või puuteplaadiga iPadis.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Arvele lisatud foto avaneb nüüd tervikuna, nii et pikk tšekk ei jää enam lõigatuks; pisipilt näitab endiselt valitud ruutu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Avalehe „Saldod inimestega” all on need, kes ei mahu, nende nägude ja „+N”-ina, mis avab Saldod.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Kõigi kulude vaates näitab „Kes maksis” nüüd sinu gruppide inimesi: vali üks või mitu, et näha kulusid, mille igaüks maksis.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pikk tšekk, näiteks makse ekraanipilt, mahub nüüd tervikuna kulu fotole: suumi välja, kuni kõik on näha.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Avalehe „Saldod inimestega” ei veni enam laias aknas välja: inimesed on kindla laiusega kaartidena.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Parandasime vea, mille tõttu võis rakendus laadima jääda, kui brauser ei saanud kohalikku salvestusruumi avada; nüüd proovib see uuesti ja näitab uuesti proovimise nuppu.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

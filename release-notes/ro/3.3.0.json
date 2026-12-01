@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplicația vorbește acum birmană: alege „မြန်မာ” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Acum poți alege engleza britanică, australiană sau canadiană ca limbă a aplicației, fiecare cu ortografia ei.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum estonă: alege „Eesti” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum gujarati: alege „ગુજરાતી” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum kannada: alege „ಕನ್ನಡ” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum khmeră: alege „ខ្មែរ” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupurile pot împărți acum în kyați myanmarezi (MMK) și rieli cambodgieni (KHR), iar un grup nou creat în Myanmar sau Cambodgia pornește în moneda țării.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum letonă: alege „Latviešu” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum lituaniană: alege „Lietuvių” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum malayalam: alege „മലയാളം” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum mongolă, kârgâză, laoțiană, islandeză, bască, galiciană și retoromană: alege-o pe a ta în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum nepaleză, azeră, amharică, singaleză și kazahă: alege-o pe a ta în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum odia: alege „ଓଡ଼ିଆ” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum punjabi: alege „ਪੰਜਾਬੀ” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum slovenă: alege „Slovenščina” în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplicația vorbește acum zulu, afrikaans, georgiană, armeană, albaneză, macedoneană și belarusă: alege-o pe a ta în Profil › Limbă sau las-o să urmeze dispozitivul tău.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "După ce postezi un comentariu la o cheltuială, ecranul derulează până la el ca să-l vezi, iar pe telefon tastatura se închide.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Cardurile, rândurile și butoanele se evidențiază acum sub cursor pe Mac și pe iPad cu mouse sau trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "O fotografie adăugată la o cheltuială se deschide acum întreagă, așa că un bon lung nu mai e tăiat; miniatura arată în continuare pătratul ales.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "În „Solduri cu persoane” de pe Acasă, persoanele care nu încap apar ca fețele lor și „+N”, care deschide Solduri.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "În Toate cheltuielile, „Cine a plătit” arată acum persoanele din grupurile tale: alege una sau mai multe ca să vezi cheltuielile plătite de fiecare.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Un bon lung, cum ar fi captura unei plăți, încape acum întreg în fotografia cheltuielii: micșorează zoomul până se vede tot.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Solduri cu persoane” de pe Acasă nu se mai întinde într-o fereastră lată: persoanele apar ca carduri de lățime fixă.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Am remediat o problemă prin care aplicația putea rămâne blocată la încărcare dacă browserul nu reușea să deschidă stocarea locală; acum reîncearcă și afișează un buton pentru a încerca din nou.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}
