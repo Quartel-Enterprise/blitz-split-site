@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Sovellus puhuu nyt burmaa: valitse ”မြန်မာ” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Voit nyt valita sovelluksen kieleksi brittiläisen, australialaisen tai kanadalaisen englannin, kukin omalla oikeinkirjoituksellaan.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt viroa: valitse ”Eesti” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt gudžaratia: valitse ”ગુજરાતી” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt kannadaa: valitse ”ಕನ್ನಡ” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt khmeriä: valitse ”ខ្មែរ” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ryhmät voivat nyt jakaa kulut Myanmarin kyateina (MMK) ja Kambodžan rieleinä (KHR), ja Myanmarissa tai Kambodžassa luotu uusi ryhmä käyttää maan omaa valuuttaa alusta alkaen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt latviaa: valitse ”Latviešu” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt liettuaa: valitse ”Lietuvių” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt malajalamia: valitse ”മലയാളം” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt mongolia, kirgiisiä, laoa, islantia, baskia, galiciaa ja retoromaania: valitse omasi kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt nepalia, azeria, amharaa, sinhalaa ja kazakkia: valitse omasi kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt orijaa: valitse ”ଓଡ଼ିଆ” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt pandžabia: valitse ”ਪੰਜਾਬੀ” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt sloveniaa: valitse ”Slovenščina” kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sovellus puhuu nyt zulua, afrikaansia, georgiaa, armeniaa, albaniaa, makedoniaa ja valkovenäjää: valitse omasi kohdassa Profiili › Kieli tai anna sen seurata laitteesi kieltä.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kun lähetät kommentin kuluun, näkymä vierittyy kommenttiisi, jotta näet sen, ja puhelimessa näppäimistö sulkeutuu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kortit, rivit ja painikkeet korostuvat nyt osoittimen alla Macissa ja iPadissa, jossa on hiiri tai ohjauslevy.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Laskuun lisätty kuva avautuu nyt kokonaisena, joten pitkä kuitti ei leikkaudu; pikkukuva näyttää edelleen valitsemasi neliön.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Etusivun ”Saldot ihmisten kanssa” -osiossa ne, jotka eivät mahdu, näkyvät kasvoinaan ja ”+N”, joka avaa Saldot.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Kaikissa kuluissa \"Kuka maksoi\" näyttää nyt ryhmiesi ihmiset: valitse yksi tai useampi nähdäksesi kulut, jotka kukin maksoi.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pitkä kuitti, kuten kuvakaappaus maksusta, mahtuu nyt kokonaan kulun kuvaan: loitonna, kunnes koko kuitti näkyy.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Etusivun ”Saldot ihmisten kanssa” ei enää veny leveässä ikkunassa: ihmiset näkyvät kiinteän levyisinä kortteina.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Korjattiin ongelma, jossa sovellus saattoi jäädä lataamaan, jos selain ei saanut paikallista tallennustilaa auki; nyt se yrittää uudelleen ja näyttää painikkeen uutta yritystä varten.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

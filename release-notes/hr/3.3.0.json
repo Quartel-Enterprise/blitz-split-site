@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikacija sada govori burmanski: odaberi „မြန်မာ“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sada kao jezik aplikacije možeš odabrati britanski, australski ili kanadski engleski, svaki s vlastitim pravopisom.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori estonski: odaberi „Eesti“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori gudžaratski: odaberi „ગુજરાતી“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori kannada: odaberi „ಕನ್ನಡ“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori kmerski: odaberi „ខ្មែរ“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupe sada mogu dijeliti u mjanmarskim kjatima (MMK) i kambodžanskim rijelima (KHR), a nova grupa napravljena u Mjanmaru ili Kambodži počinje u valuti te zemlje.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori latvijski: odaberi „Latviešu“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori litavski: odaberi „Lietuvių“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori malajalamski: odaberi „മലയാളം“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori mongolski, kirgiski, laoski, islandski, baskijski, galicijski i retoromanski: odaberi svoj u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori nepalski, azerbajdžanski, amharski, sinhaleški i kazaški: odaberi svoj u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori orijski: odaberi „ଓଡ଼ିଆ“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori pandžapski: odaberi „ਪੰਜਾਬੀ“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori slovenski: odaberi „Slovenščina“ u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacija sada govori zulu, afrikaans, gruzijski, armenski, albanski, makedonski i bjeloruski: odaberi svoj u Profil › Jezik ili ostavi jezik svog uređaja.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nakon što objavite komentar na trošak, zaslon se pomiče do njega da ga vidite, a na mobitelu se tipkovnica zatvara.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kartice, retci i gumbi sada se ističu ispod pokazivača na Macu i na iPadu s mišem ili dodirnom pločicom.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Fotografija dodana računu sada se otvara cijela, pa dugi račun više nije odrezan; sličica i dalje prikazuje kvadrat koji si odabrao.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "U „Saldima s osobama” na početnom zaslonu osobe koje ne stanu prikazuju se kao njihova lica i „+N”, koji otvara Salda.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "U Svim troškovima „Tko je platio” sada prikazuje osobe iz vaših grupa: odaberite jednu ili više da vidite troškove koje je svaka platila.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dugačak račun, poput snimke zaslona plaćanja, sada stane cijeli u fotografiju troška: smanji zum dok se ne vidi cijeli.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Salda s osobama” na početnom zaslonu više se ne razvlače u širokom prozoru: osobe se prikazuju kao kartice stalne širine.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ispravljen je problem zbog kojeg je aplikacija mogla zapeti pri učitavanju ako preglednik nije mogao otvoriti lokalnu pohranu; sada pokušava ponovno i nudi gumb za ponovni pokušaj.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

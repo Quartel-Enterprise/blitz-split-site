@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikácia teraz hovorí po barmsky: vyber „မြန်မာ“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Teraz si môžeš ako jazyk aplikácie vybrať britskú, austrálsku alebo kanadskú angličtinu, každú s vlastným pravopisom.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po estónsky: vyber „Eesti“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po gudžarátsky: vyber „ગુજરાતી“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po kannadsky: vyber „ಕನ್ನಡ“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po khmérsky: vyber „ខ្មែរ“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Skupiny teraz môžu deliť v mjanmarských kjatoch (MMK) a kambodžských rieloch (KHR) a nová skupina vytvorená v Mjanmarsku alebo Kambodži začína v miestnej mene.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po lotyšsky: vyber „Latviešu“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po litovsky: vyber „Lietuvių“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po malajálamsky: vyber „മലയാളം“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po mongolsky, kirgizsky, laosky, islandsky, baskicky, galícijsky a rétorománsky: vyber si svoj jazyk v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po nepálsky, azerbajdžansky, amharsky, sinhálsky a kazašsky: vyber si svoj jazyk v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po urijsky: vyber „ଓଡ଼ିଆ“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po pandžábsky: vyber „ਪੰਜਾਬੀ“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po slovinsky: vyber „Slovenščina“ v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikácia teraz hovorí po zulsky, afrikánsky, gruzínsky, arménsky, albánsky, macedónsky a bielorusky: vyber si svoj jazyk v Profil › Jazyk, alebo nechaj jazyk zariadenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Po pridaní komentára k výdavku sa obrazovka posunie k nemu, aby ste ho videli, a na telefóne sa klávesnica zatvorí.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Karty, riadky a tlačidlá sa teraz zvýraznia pod ukazovateľom na Macu a na iPade s myšou alebo trackpadom.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Fotka pridaná k útrate sa teraz otvorí celá, takže dlhý bloček už nie je orezaný; náhľad stále ukazuje vybraný štvorec.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "V „Zostatkoch s ľuďmi“ na domovskej obrazovke sa ľudia, ktorí sa nezmestia, zobrazia ako ich tváre a „+N“, ktoré otvorí Zostatky.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Vo Všetkých výdavkoch teraz filter „Kto zaplatil“ ukazuje ľudí z vašich skupín: vyberte jedného či viacerých a uvidíte výdavky, ktoré každý zaplatil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dlhý blok, napríklad snímka obrazovky platby, sa teraz zmestí celý do fotky výdavku: oddiaľ, kým nebude vidieť celý.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Zostatky s ľuďmi“ na domovskej obrazovke sa v širokom okne už neroztiahnu: ľudia sa zobrazujú ako karty pevnej šírky.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Opravili sme problém, pri ktorom sa aplikácia mohla zaseknúť pri načítavaní, ak prehliadač nedokázal otvoriť miestne úložisko; teraz to skúsi znova a ponúkne tlačidlo na opakovanie.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

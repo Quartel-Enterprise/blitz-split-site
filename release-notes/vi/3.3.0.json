@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Ứng dụng giờ đã có tiếng Miến Điện: chọn “မြန်မာ” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Giờ bạn có thể chọn tiếng Anh Anh, Úc hoặc Canada làm ngôn ngữ của ứng dụng, mỗi loại với cách viết riêng.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Estonia: chọn “Eesti” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Gujarat: chọn “ગુજરાતી” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Kannada: chọn “ಕನ್ನಡ” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Khmer: chọn “ខ្មែរ” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nhóm giờ có thể chia bằng kyat Myanmar (MMK) và riel Campuchia (KHR), và nhóm mới được tạo ở Myanmar hoặc Campuchia sẽ bắt đầu với đồng tiền của nước đó.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Latvia: chọn “Latviešu” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Litva: chọn “Lietuvių” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Malayalam: chọn “മലയാളം” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Mông Cổ, tiếng Kyrgyz, tiếng Lào, tiếng Iceland, tiếng Basque, tiếng Galicia và tiếng Romansh: chọn ngôn ngữ của bạn trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Nepal, tiếng Azerbaijan, tiếng Amhara, tiếng Sinhala và tiếng Kazakh: chọn ngôn ngữ của bạn trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Odia: chọn “ଓଡ଼ିଆ” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Punjab: chọn “ਪੰਜਾਬੀ” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Slovenia: chọn “Slovenščina” trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ứng dụng giờ đã có tiếng Zulu, tiếng Afrikaans, tiếng Gruzia, tiếng Armenia, tiếng Albania, tiếng Macedonia và tiếng Belarus: chọn ngôn ngữ của bạn trong Hồ sơ › Ngôn ngữ, hoặc để ứng dụng theo ngôn ngữ của thiết bị.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sau khi bạn đăng bình luận về một khoản chi, màn hình cuộn đến bình luận đó để bạn thấy, và trên điện thoại bàn phím sẽ đóng.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Thẻ, hàng và nút giờ sáng lên khi con trỏ đi qua trên Mac và trên iPad có chuột hoặc bàn di chuột.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Ảnh thêm vào hóa đơn giờ mở ra đầy đủ, nên biên lai dài không bị cắt; ảnh thu nhỏ vẫn hiện ô vuông bạn đã chọn.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Trong “Số dư với mọi người” ở Trang chủ, những người không vừa hiện thành khuôn mặt và “+N”, mở ra Số dư.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Trong Tất cả khoản chi, \"Ai đã trả\" giờ liệt kê mọi người trong nhóm của bạn: chọn một hoặc nhiều người để xem các khoản mỗi người đã trả.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Biên lai dài, như ảnh chụp màn hình thanh toán, giờ vừa trọn trong ảnh của khoản chi: thu nhỏ đến khi thấy toàn bộ.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Số dư với mọi người” ở Trang chủ không còn bị kéo giãn trong cửa sổ rộng: mọi người hiện thành thẻ có chiều rộng cố định.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Đã sửa lỗi khiến ứng dụng có thể bị kẹt ở màn hình tải khi trình duyệt không mở được bộ nhớ cục bộ; nay ứng dụng sẽ tự thử lại và hiện nút thử lại.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

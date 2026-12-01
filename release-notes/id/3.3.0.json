@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikasi kini berbahasa Burma: pilih \"မြန်မာ\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sekarang kamu bisa memilih bahasa Inggris Britania, Australia, atau Kanada sebagai bahasa aplikasi, masing-masing dengan ejaannya sendiri.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Estonia: pilih \"Eesti\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Gujarat: pilih \"ગુજરાતી\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Kannada: pilih \"ಕನ್ನಡ\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Khmer: pilih \"ខ្មែរ\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grup kini bisa membagi dalam kyat Myanmar (MMK) dan riel Kamboja (KHR), dan grup baru yang dibuat di Myanmar atau Kamboja langsung memakai mata uang negara itu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Latvia: pilih \"Latviešu\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Lituania: pilih \"Lietuvių\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Malayalam: pilih \"മലയാളം\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Mongolia, Kirgiz, Lao, Islandia, Basque, Galisia, dan Romansh: pilih bahasamu di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Nepali, Azerbaijan, Amhar, Sinhala, dan Kazakh: pilih bahasamu di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Odia: pilih \"ଓଡ଼ିଆ\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Punjabi: pilih \"ਪੰਜਾਬੀ\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Slovenia: pilih \"Slovenščina\" di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikasi kini berbahasa Zulu, Afrikaans, Georgia, Armenia, Albania, Makedonia, dan Belarus: pilih bahasamu di Profil › Bahasa, atau biarkan mengikuti perangkatmu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Setelah kamu mengirim komentar pada tagihan, layar bergulir ke komentarmu agar terlihat, dan di ponsel keyboard tertutup.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kartu, baris, dan tombol kini menyala saat penunjuk berada di atasnya di Mac dan di iPad dengan mouse atau trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Foto yang ditambahkan ke tagihan kini terbuka utuh, jadi struk panjang tidak terpotong; gambar kecilnya tetap menampilkan kotak yang kamu bingkai.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Di “Saldo dengan orang” di Beranda, orang yang tidak muat tampil sebagai wajah mereka dan “+N”, yang membuka Saldo.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Di Semua pengeluaran, \"Siapa yang bayar\" kini menampilkan orang-orang di grupmu: pilih satu atau lebih untuk melihat tagihan yang dibayar masing-masing.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Struk panjang, seperti tangkapan layar pembayaran, kini muat utuh di foto tagihan: perkecil zoom sampai semuanya terlihat.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldo dengan orang” di Beranda tidak lagi melebar di jendela yang lebar: orang tampil sebagai kartu dengan lebar tetap.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Memperbaiki masalah yang membuat aplikasi bisa terjebak saat memuat jika peramban gagal membuka penyimpanan lokal; kini aplikasi mencoba lagi dan menampilkan tombol coba lagi.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

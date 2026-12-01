@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "L’app ara parla birmà: tria «မြန်မာ» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ara pots triar l'anglès britànic, australià o canadenc com a idioma de l'app, cadascun amb la seva ortografia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla estonià: tria «Eesti» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla gujarati: tria «ગુજરાતી» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla kannada: tria «ಕನ್ನಡ» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla khmer: tria «ខ្មែរ» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Els grups ara poden dividir en kyat de Myanmar (MMK) i en riel cambodjà (KHR), i un grup nou creat a Myanmar o Cambodja comença en la moneda del país.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla letó: tria «Latviešu» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla lituà: tria «Lietuvių» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla malaiàlam: tria «മലയാളം» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla mongol, kirguís, laosià, islandès, basc, gallec i romanx: tria el teu a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla nepalès, azerbaidjanès, amhàric, singalès i kazakh: tria el teu a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla oriya: tria «ଓଡ଼ିଆ» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla panjabi: tria «ਪੰਜਾਬੀ» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla eslovè: tria «Slovenščina» a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "L’app ara parla zulu, afrikaans, georgià, armeni, albanès, macedoni i bielorús: tria el teu a Perfil › Idioma, o deixa que segueixi el teu dispositiu.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Després de publicar un comentari en una despesa, la pantalla es desplaça fins a ell perquè el vegis, i al mòbil el teclat es tanca.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Les targetes, files i botons ara es ressalten sota el punter al Mac i a l'iPad amb ratolí o trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Una foto afegida a una despesa ara s’obre sencera, així que un tiquet llarg ja no queda tallat; la miniatura continua mostrant el quadrat que has enquadrat.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A «Saldos amb persones» a l’Inici, les persones que no hi caben apareixen com les seves cares i «+N», que obre Saldos.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "A Totes les despeses, \"Qui ha pagat\" ara mostra les persones dels teus grups: tria'n una o més per veure les despeses que ha pagat cadascuna.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Un rebut llarg, com la captura d’un pagament, ara hi cap sencer a la foto de la despesa: allunya el zoom fins que es vegi tot.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "«Saldos amb persones» a l’Inici ja no s’estira en una finestra ampla: les persones apareixen com a targetes d’amplada fixa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Hem corregit un problema que podia deixar l'app bloquejada carregant si el navegador no podia obrir l'emmagatzematge local; ara ho reintenta i mostra un botó per tornar-ho a provar.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

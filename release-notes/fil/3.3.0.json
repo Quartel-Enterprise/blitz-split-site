@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Marunong na ng Burmese ang app: piliin ang \"မြန်မာ\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Puwede mo na ngayong piliin ang British, Australian o Canadian English bilang wika ng app, bawat isa ay may sariling baybay.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Estonian ang app: piliin ang \"Eesti\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Gujarati ang app: piliin ang \"ગુજરાતી\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Kannada ang app: piliin ang \"ಕನ್ನಡ\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Khmer ang app: piliin ang \"ខ្មែរ\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Puwede nang maghati ang mga grupo sa Myanmar kyat (MMK) at Cambodian riel (KHR), at ang bagong grupong ginawa sa Myanmar o Cambodia ay magsisimula sa pera ng bansang iyon.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Latvian ang app: piliin ang \"Latviešu\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Lithuanian ang app: piliin ang \"Lietuvių\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Malayalam ang app: piliin ang \"മലയാളം\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Mongolian, Kyrgyz, Lao, Icelandic, Basque, Galician at Romansh ang app: piliin ang sa iyo sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Nepali, Azerbaijani, Amharic, Sinhala at Kazakh ang app: piliin ang sa iyo sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Odia ang app: piliin ang \"ଓଡ଼ିଆ\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Punjabi ang app: piliin ang \"ਪੰਜਾਬੀ\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Slovenian ang app: piliin ang \"Slovenščina\" sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marunong na ng Zulu, Afrikaans, Georgian, Armenian, Albanian, Macedonian at Belarusian ang app: piliin ang sa iyo sa Profile › Wika, o hayaan itong sundin ang device mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pagkatapos mong mag-post ng komento sa isang gastos, nag-i-scroll ang screen sa komento mo para makita mo ito, at sa phone nagsasara ang keyboard.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Umiilaw na ngayon ang mga card, row at button sa ilalim ng pointer sa Mac at sa iPad na may mouse o trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Buo nang nabubuksan ang larawang idinagdag sa bill, kaya hindi na naputol ang mahabang resibo; ipinapakita pa rin ng thumbnail ang parisukat na pinili mo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Sa “Mga balanse sa mga tao” sa Home, ang mga hindi kasya ay lumalabas bilang kanilang mukha at “+N”, na nagbubukas ng Mga Balanse.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Sa Lahat ng gastos, ipinapakita na ng \"Sino ang nagbayad\" ang mga tao sa mga grupo mo: pumili ng isa o higit pa para makita ang mga gastos na binayaran ng bawat isa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ang mahabang resibo, gaya ng screenshot ng bayad, ay kasya na nang buo sa litrato ng gastos: mag-zoom out hanggang makita ang lahat.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Hindi na umaabot sa buong malapad na window ang “Mga balanse sa mga tao” sa Home: lumalabas ang mga tao bilang card na may takdang lapad.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Inayos ang isyu kung saan maaaring ma-stuck ang app sa pag-load kapag nabigong buksan ng browser ang local storage nito; ngayon ay sinusubukan nitong muli at nagpapakita ng button para subukan ulit.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

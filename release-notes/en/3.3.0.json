@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "The app now speaks Burmese: pick \"မြန်မာ\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now choose British, Australian or Canadian English as the app's language, each with its own spelling.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Estonian: pick \"Eesti\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Gujarati: pick \"ગુજરાતી\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Kannada: pick \"ಕನ್ನಡ\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Khmer: pick \"ខ្មែរ\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Groups can now split in Myanmar kyat (MMK) and Cambodian riel (KHR), and a new group in Myanmar or Cambodia starts in its own currency.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Latvian: pick \"Latviešu\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Lithuanian: pick \"Lietuvių\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Malayalam: pick \"മലയാളം\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Mongolian, Kyrgyz, Lao, Icelandic, Basque, Galician and Romansh: pick yours in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Nepali, Azerbaijani, Amharic, Sinhala and Kazakh: pick yours in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Odia: pick \"ଓଡ଼ିଆ\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Punjabi: pick \"ਪੰਜਾਬੀ\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Slovenian: pick \"Slovenščina\" in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now speaks Zulu, Afrikaans, Georgian, Armenian, Albanian, Macedonian and Belarusian: pick yours in Profile › Language, or let it follow your device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "After you post a comment on a bill, it scrolls to your comment so you can see it, and on a phone the keyboard closes.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Cards, rows and buttons now light up under the pointer on the Mac and on an iPad with a mouse or trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "A photo added to a bill now opens whole, so a tall receipt isn't cut off; its tile still shows the square you framed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In “Balances with people” on Home, the people who don't fit show as their faces and “+N”, which opens Balances.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "In All expenses, \"Who paid\" now lists the people of your groups: pick one or more to see the bills each of them paid.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A long receipt, like a payment screenshot, now fits whole in a bill's photo: zoom out until all of it shows.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Balances with people” on Home no longer stretches across a wide window: people show as cards of a fixed width.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed an issue where the app could get stuck loading if the browser failed to open its local storage, now retrying and offering a button to try again.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

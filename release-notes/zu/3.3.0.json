@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "I-app manje ikhuluma isiBurma: khetha \"မြန်မာ\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Manje ungakhetha isiNgisi saseBrithani, sase-Australia noma saseCanada njengolimi lwe-app, ngasinye sinendlela yaso yokupela.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isi-Estonia: khetha \"Eesti\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiGujarati: khetha \"ગુજરાતી\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiKannada: khetha \"ಕನ್ನಡ\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiKhmer: khetha \"ខ្មែរ\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Amaqembu manje angahlukanisa nge-kyat yaseMyanmar (MMK) nange-riel yaseCambodia (KHR), futhi iqembu elisha eMyanmar noma eCambodia liqala ngohlobo lwemali yakhona.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiLatvia: khetha \"Latviešu\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiLithuania: khetha \"Lietuvių\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiMalayalam: khetha \"മലയാളം\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiMongolia, isiKyrgyz, isiLao, isi-Iceland, isiBasque, isiGalicia nesiRomansh: khetha olwakho ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiNepali, isi-Azerbaijani, isi-Amharic, isiSinhala nesiKazakh: khetha olwakho ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isi-Odia: khetha \"ଓଡ଼ିଆ\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiPunjabi: khetha \"ਪੰਜਾਬੀ\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiSlovenia: khetha \"Slovenščina\" ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "I-app manje ikhuluma isiZulu, isiBhunu, isiGeorgia, isi-Armenia, isi-Albania, isiMacedonia nesiBelarus: khetha olwakho ku-Iphrofayela › Ulimi, noma uyivumele ilandele idivayisi yakho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ngemva kokuthumela amazwana esindlekweni, kuskrolela kumazwana akho ukuze uwabone, futhi efonini ikhibhodi iyavaleka.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Amakhadi, imigqa nezinkinobho manje kuyakhanya ngaphansi kwesikhombi ku-Mac naku-iPad enegundane noma i-trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Isithombe esengezwe esindlekweni manje sivuleka siphelele, ngakho irisidi ende ayinqunywa; ithayela laso lisabonisa isikwele osihlelile.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ku-“Amabhalansi nabantu” ku-Ikhaya, abantu abangangeni baboniswa ngobuso babo kanye no-“+N”, okuvula Amabhalansi.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Ku-Zonke izindleko, \"Ubani okhokhile\" manje kubala abantu bamaqembu akho: khetha oyedwa noma ngaphezulu ukuze ubone izindleko ezikhokhwe yilowo nalowo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Irisidi ende, njengesithombe-skrini senkokhelo, manje ingena yonke esithombeni sesindleko: nciphisa ukusondeza ize ibonakale yonke.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Amabhalansi nabantu” ku-Ikhaya awasaluleki kulo lonke iwindi elibanzi: abantu baboniswa njengamakhadi anobubanzi obungashintshi.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Silungise inkinga lapho uhlelo lokusebenza belungabambeka luloda uma isiphequluli sihluleka ukuvula isitoreji sasendaweni; manje seluyazama futhi bese lubonisa inkinobho yokuzama futhi.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

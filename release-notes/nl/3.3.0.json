@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "De app spreekt nu Birmaans: kies \"မြန်မာ\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Je kunt nu Brits, Australisch of Canadees Engels kiezen als taal van de app, elk met de eigen spelling.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Estisch: kies \"Eesti\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Gujarati: kies \"ગુજરાતી\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Kannada: kies \"ಕನ್ನಡ\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Khmer: kies \"ខ្មែរ\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Groepen kunnen nu verdelen in Myanmarese kyat (MMK) en Cambodjaanse riel (KHR), en een nieuwe groep die in Myanmar of Cambodja wordt gemaakt, start in de lokale valuta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Lets: kies \"Latviešu\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Litouws: kies \"Lietuvių\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Malayalam: kies \"മലയാളം\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Mongools, Kirgizisch, Laotiaans, IJslands, Baskisch, Galicisch en Reto-Romaans: kies de jouwe in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Nepalees, Azerbeidzjaans, Amhaars, Singalees en Kazachs: kies de jouwe in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Odia: kies \"ଓଡ଼ିଆ\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Punjabi: kies \"ਪੰਜਾਬੀ\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Sloveens: kies \"Slovenščina\" in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "De app spreekt nu Zoeloe, Afrikaans, Georgisch, Armeens, Albanees, Macedonisch en Belarussisch: kies de jouwe in Profiel › Taal, of laat hem je toestel volgen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nadat je een reactie op een uitgave plaatst, scrolt het scherm ernaartoe zodat je die ziet, en op een telefoon sluit het toetsenbord.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kaarten, rijen en knoppen lichten nu op onder de aanwijzer op de Mac en op een iPad met muis of trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Een foto bij een uitgave opent nu in zijn geheel, dus een lang bonnetje wordt niet meer afgesneden; de miniatuur toont nog steeds het vierkant dat je koos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In “Saldi met mensen” op Home staan de mensen die niet passen als hun gezichten en “+N”, dat Saldi opent.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "In Alle uitgaven toont \"Wie betaalde\" nu de mensen uit je groepen: kies er een of meer om de uitgaven te zien die zij betaalden.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Een lange bon, zoals een screenshot van een betaling, past nu helemaal in de foto van de uitgave: zoom uit tot alles te zien is.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldi met mensen” op Home rekt niet meer uit in een breed venster: mensen staan als kaarten met een vaste breedte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Een probleem opgelost waarbij de app kon blijven laden als de browser de lokale opslag niet kon openen; de app probeert het nu opnieuw en toont een knop om opnieuw te proberen.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

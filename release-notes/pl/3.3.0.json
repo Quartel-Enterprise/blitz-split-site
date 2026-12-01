@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Aplikacja mówi teraz w języku birmańskim: wybierz „မြန်မာ” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Możesz teraz wybrać brytyjski, australijski lub kanadyjski angielski jako język aplikacji, każdy z własną pisownią.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po estońsku: wybierz „Eesti” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po gudżarati: wybierz „ગુજરાતી” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz w języku kannada: wybierz „ಕನ್ನಡ” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz w języku khmerskim: wybierz „ខ្មែរ” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Grupy mogą teraz dzielić w kiatach birmańskich (MMK) i rielach kambodżańskich (KHR), a nowa grupa założona w Mjanmie lub Kambodży startuje w walucie tego kraju.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po łotewsku: wybierz „Latviešu” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po litewsku: wybierz „Lietuvių” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz w języku malajalam: wybierz „മലയാളം” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po mongolsku, kirgisku, laotańsku, islandzku, baskijsku, galicyjsku i retoromańsku: wybierz swój język w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po nepalsku, azersku, amharsku, syngalesku i kazachsku: wybierz swój język w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz w języku orija: wybierz „ଓଡ଼ିଆ” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po pendżabsku: wybierz „ਪੰਜਾਬੀ” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz po słoweńsku: wybierz „Slovenščina” w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Aplikacja mówi teraz w językach zulu i afrikaans oraz po gruzińsku, ormiańsku, albańsku, macedońsku i białorusku: wybierz swój język w Profil › Język albo zostaw język urządzenia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Po dodaniu komentarza do wydatku ekran przewija się do niego, żebyś go zobaczył, a na telefonie klawiatura się zamyka.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Karty, wiersze i przyciski podświetlają się teraz pod wskaźnikiem na Macu oraz na iPadzie z myszą lub gładzikiem.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Zdjęcie dodane do rachunku otwiera się teraz w całości, więc długi paragon nie jest ucięty; miniatura nadal pokazuje wykadrowany kwadrat.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "W „Salda z osobami” na ekranie głównym osoby, które się nie mieszczą, są pokazane jako ich twarze i „+N”, które otwiera Salda.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "We Wszystkich wydatkach filtr „Kto zapłacił” pokazuje teraz osoby z Twoich grup: wybierz jedną lub kilka, by zobaczyć wydatki, które każda z nich opłaciła.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Długi paragon, np. zrzut ekranu płatności, mieści się teraz w całości na zdjęciu wydatku: oddal, aż będzie widoczny cały.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "„Salda z osobami” na ekranie głównym nie rozciąga się już w szerokim oknie: osoby są pokazane jako karty o stałej szerokości.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Naprawiono problem, przez który aplikacja mogła zatrzymać się na ekranie ładowania, gdy przeglądarka nie mogła otworzyć pamięci lokalnej; teraz ponawia próbę i pokazuje przycisk ponowienia.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

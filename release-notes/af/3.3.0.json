@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "Die app praat nou Birmaans: kies \"မြန်မာ\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Jy kan nou Britse, Australiese of Kanadese Engels as die app se taal kies, elkeen met sy eie spelling.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Estnies: kies \"Eesti\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Goedjarati: kies \"ગુજરાતી\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Kannada: kies \"ಕನ್ನಡ\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Khmer: kies \"ខ្មែរ\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Groepe kan nou in Mianmar-kyat (MMK) en Kambodjaanse riel (KHR) verdeel, en 'n nuwe groep in Mianmar of Kambodja begin in sy eie geldeenheid.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Letties: kies \"Latviešu\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Litaus: kies \"Lietuvių\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Malabaars: kies \"മലയാളം\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Mongools, Kirgisies, Lao, Yslands, Baskies, Galicies en Reto-Romaans: kies joune in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Nepalees, Azerbeidjans, Amharies, Sinhala en Kazaks: kies joune in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Odia: kies \"ଓଡ଼ିଆ\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Pandjabi: kies \"ਪੰਜਾਬੀ\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Sloweens: kies \"Slovenščina\" in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Die app praat nou Zoeloe, Afrikaans, Georgies, Armeens, Albanees, Masedonies en Belarussies: kies joune in Profiel › Taal, of laat dit jou toestel volg.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nadat jy 'n opmerking op 'n uitgawe geplaas het, rol dit na jou opmerking sodat jy dit kan sien, en op 'n foon maak die sleutelbord toe.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Kaarte, rye en knoppies lig nou op onder die wyser op die Mac en op 'n iPad met 'n muis of spoorblok.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "'n Foto wat by 'n uitgawe gevoeg is, maak nou heeltemal oop, sodat 'n lang strokie nie afgesny word nie; sy teël wys steeds die vierkant wat jy geraam het.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In “Saldo's met mense” op Tuis wys die mense wat nie inpas nie as hul gesiggies en “+N”, wat Saldo's oopmaak.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "In Alle uitgawes lys \"Wie het betaal\" nou die mense van jou groepe: kies een of meer om die uitgawes te sien wat elkeen van hulle betaal het.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "'n Lang strokie, soos 'n skermskoot van 'n betaling, pas nou heeltemal in 'n uitgawe se foto: zoem uit totdat alles wys.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldo's met mense” op Tuis rek nie meer oor 'n breë venster nie: mense verskyn as kaarte met 'n vaste breedte.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "'n Probleem is reggestel waar die toepassing kon vashaak tydens laai as die blaaier nie plaaslike berging kon oopmaak nie; dit probeer nou weer en wys 'n knoppie om weer te probeer.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

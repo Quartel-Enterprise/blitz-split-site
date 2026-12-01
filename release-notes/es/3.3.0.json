@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "notes": [
+    {
+      "text": "La app ahora habla birmano: elige \"မြန်မာ\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ahora puedes elegir el inglés británico, australiano o canadiense como idioma de la app, cada uno con su ortografía.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla estonio: elige \"Eesti\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla guyaratí: elige \"ગુજરાતી\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla canarés: elige \"ಕನ್ನಡ\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla jemer: elige \"ខ្មែរ\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Los grupos ya pueden dividir en kiat birmano (MMK) y en riel camboyano (KHR), y un grupo nuevo creado en Myanmar o Camboya empieza en la moneda local.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla letón: elige \"Latviešu\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla lituano: elige \"Lietuvių\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla malayalam: elige \"മലയാളം\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla mongol, kirguís, lao, islandés, euskera, gallego y romanche: elige el tuyo en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla nepalí, azerbaiyano, amárico, cingalés y kazajo: elige el tuyo en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla oriya: elige \"ଓଡ଼ିଆ\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla panyabí: elige \"ਪੰਜਾਬੀ\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla esloveno: elige \"Slovenščina\" en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora habla zulú, afrikáans, georgiano, armenio, albanés, macedonio y bielorruso: elige el tuyo en Perfil › Idioma, o deja que siga a tu dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Después de publicar un comentario en una cuenta, la pantalla baja hasta él para que lo veas, y en el celular el teclado se cierra.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Las tarjetas, filas y botones ahora se resaltan bajo el puntero en la Mac y en el iPad con mouse o trackpad.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "La foto que agregas a una cuenta ahora se abre completa, así un comprobante largo no queda cortado; la miniatura sigue mostrando el cuadrado que encuadraste.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En “Saldos con personas” en Inicio, las personas que no caben aparecen como sus caras y “+N”, que abre Saldos.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "En Todos los gastos, \"Quién pagó\" ahora muestra a las personas de tus grupos: elige una o varias para ver las cuentas que pagó cada una.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Un comprobante largo, como la captura de un pago, ahora cabe entero en la foto de la cuenta: aleja el zoom hasta que se vea completo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "“Saldos con personas” en Inicio ya no se estira en una ventana ancha: las personas aparecen como tarjetas de ancho fijo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos un problema por el que la app podía quedarse cargando si el navegador no lograba abrir el almacenamiento local; ahora reintenta y muestra un botón para volver a intentarlo.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}
